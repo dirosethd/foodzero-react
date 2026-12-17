@@ -8,8 +8,8 @@
 2. Скачайте проект:
 
 ```powershell
-git clone https://github.com/<ваш-логин>/foodzero.git
-cd foodzero
+git clone https://github.com/dirosethd/foodzero-react.git
+cd foodzero-react
 ```
 
 3. Установите зависимости и запустите:
